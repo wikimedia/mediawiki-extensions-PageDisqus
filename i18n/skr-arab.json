@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"pagedisqus-desc": "Disqus تبصرہ خدمت کوں جوڑیندا ہے",
+	"pagedisqus-title": "آپݨی رائے ونڈو",
+	"pagedisqus-noscript": "ڳالھ مہاڑ سلسلہ ݙیکھو۔",
+	"pagedisqus-shortname": "مہربانی کر تے LocalSettings.php وچ <code>$wgPageDisqusShortname</code> مقرر کرو"
+}
